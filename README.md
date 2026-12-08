@@ -1,5 +1,4 @@
 <h1><p align="center">
-  <img src="./assets/images/ladybird.png" alt="Ladybird Logo" width="128">
   <img src="./assets/images/appimage.png" alt="AppImage Logo" width="128">
   <br>Ladybird AppImage<br>
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
