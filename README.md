@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/github/v/release/pkgforge-dev/ladybird-appimage" alt="GitHub Release">
   <img src="https://img.shields.io/github/release-date/pkgforge-dev/ladybird-appimage" alt="GitHub Release Date">
   <img src="https://img.shields.io/github/downloads/pkgforge-dev/ladybird-appimage/total" alt="GitHub Downloads (all assets/images, all releases)">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://cdn.jsdelivr.net/gh/pkgforge-dev/Anylinux-stats@main/.github/repos.stats.monthly.json&amp;query=%24%5B%27ladybird-appimage%27%5D&amp;label=Downloads%2FMonth&amp;color=blue" alt="Downloads per Month">
   <img src="https://img.shields.io/github/downloads/pkgforge-dev/ladybird-appimage/latest/total" alt="GitHub Downloads (all assets/images, latest release)">
 </p></h1>
 
